@@ -1,6 +1,1 @@
-﻿{
-  "version": "1.0.0",
-  "url": "https://github.com/Akand21/terkan-releases/releases/download/v1.0.0/Terkan_Setup_v1.0.exe",
-  "sha256": "7f99b0ebec072a980ffd789bee1c762fd869f04203d5aedbe6f79f3d761e7499",
-  "notes": "Ilk kararli surum: Profesyonel SVG arayuz, ses kontrolu ve otomatik guncelleme."
-}
+{"version": "1.2.0", "url": "https://github.com/Akand21/terkan-releases/releases/download/v1.2.0/Terkan_Setup_v1.2.0.exe", "sha256": "39686a948aaa68c653b3d4d7a2f811f04ecd76101bdd28bd83acc30f3375959b", "notes": "7 dil, 300+ ses, acik sekmelere gecis, dogrulamali kaydirma, daha hizli dinleme ve soz kesme."}
